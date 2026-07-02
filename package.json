@@ -1,0 +1,30 @@
+{
+  "name": "ai-stacks",
+  "version": "0.1.0",
+  "description": "A unified monorepo combining multiple AI and automation platforms",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "install:all": "npm install",
+    "build": "npm run build --workspaces",
+    "dev": "npm run dev --workspaces",
+    "test": "npm run test --workspaces",
+    "lint": "npm run lint --workspaces",
+    "type-check": "npm run type-check --workspaces"
+  },
+  "keywords": [
+    "monorepo",
+    "ai",
+    "automation",
+    "workflow",
+    "database",
+    "spreadsheet"
+  ],
+  "author": "itsahshagar",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
